@@ -6,7 +6,7 @@
 
 ## What Is This?
 
-A physics-based interactive game built in Unity for a university assignment. Players navigate a hockey puck through three distinct environments — each with different physics behaviors and mechanics:
+A physics-based interactive game built in Unity for a university assignment. Players navigate a hockey puck through three distinct environments each with different physics behaviors and mechanics:
 
 | Stage | Environment | Mechanic |
 |-------|-------------|----------|
@@ -34,7 +34,7 @@ The game includes a **life system**, **particle effects** for environmental feed
 
 Midway through development, I realized the core mechanic we built was **technically correct but felt wrong to play**. Players were frustrated rather than engaged.
 
-We made the decision to **redesign the entire gameplay loop from scratch** — discarding weeks of work. That was difficult, but the result was a game that actually worked as an *experience*, not just a system.
+We made the decision to **redesign the entire gameplay loop from scratch**  discarding weeks of work. That was difficult, but the result was a game that actually worked as an *experience*, not just a system.
 
 > **What I learned:** Good design starts from the player's experience, not the feature list. The best version of something often requires letting go of the first version entirely.
 
@@ -56,7 +56,7 @@ We made the decision to **redesign the entire gameplay loop from scratch** — d
 
 ## Reflection
 
-This project taught me more about **product thinking** than any lecture could. The moment we decided to scrap and restart — that was the moment I understood that iteration is not failure. It is the process.
+This project taught me more about **product thinking** than any lecture could. The moment we decided to scrap and restart that was the moment I understood that iteration is not failure. It is the process.
 
 ---
 
